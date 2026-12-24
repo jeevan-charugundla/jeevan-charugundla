@@ -1473,6 +1473,10 @@
     },
     {
       "date": "2026-12-23",
+      "contributionCount": 4
+    },
+    {
+      "date": "2026-12-24",
       "contributionCount": 0
     }
   ],
@@ -1506,11 +1510,11 @@
       "stargazers_count": 0
     },
     {
-      "name": "Jeevancharu.me",
-      "description": "A project built to solve a real problem.",
-      "language": "TypeScript",
-      "html_url": "https://github.com/jeevan-charugundla/Jeevancharu.me",
-      "stargazers_count": 0
+      "name": "NOVA-web-extension",
+      "description": "NOVA is a customizable Chrome New Tab extension featuring beautiful glassmorphism dashboards, productivity widgets, real-time activity tracking, GitHub integration, quick notes, task management, and personalized dashboard presets for students, developers, freelancers, and businesses.",
+      "language": "JavaScript",
+      "html_url": "https://github.com/jeevan-charugundla/NOVA-web-extension",
+      "stargazers_count": 1
     }
   ]
 }
