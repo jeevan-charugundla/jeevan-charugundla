@@ -4,34 +4,6 @@
   },
   "daily": [
     {
-      "date": "2025-12-21",
-      "contributionCount": 0
-    },
-    {
-      "date": "2025-12-22",
-      "contributionCount": 0
-    },
-    {
-      "date": "2025-12-23",
-      "contributionCount": 0
-    },
-    {
-      "date": "2025-12-24",
-      "contributionCount": 7
-    },
-    {
-      "date": "2025-12-25",
-      "contributionCount": 3
-    },
-    {
-      "date": "2025-12-26",
-      "contributionCount": 1
-    },
-    {
-      "date": "2025-12-27",
-      "contributionCount": 5
-    },
-    {
       "date": "2025-12-28",
       "contributionCount": 6
     },
@@ -1485,6 +1457,10 @@
     },
     {
       "date": "2026-12-26",
+      "contributionCount": 2
+    },
+    {
+      "date": "2026-12-27",
       "contributionCount": 0
     }
   ],
@@ -1518,11 +1494,11 @@
       "stargazers_count": 0
     },
     {
-      "name": "NOVA-web-extension",
-      "description": "NOVA is a customizable Chrome New Tab extension featuring beautiful glassmorphism dashboards, productivity widgets, real-time activity tracking, GitHub integration, quick notes, task management, and personalized dashboard presets for students, developers, freelancers, and businesses.",
-      "language": "JavaScript",
-      "html_url": "https://github.com/jeevan-charugundla/NOVA-web-extension",
-      "stargazers_count": 1
+      "name": "DeepProof-AI",
+      "description": "A multimodal AI-powered media forensics platform that detects potentially AI-generated and manipulated images, videos, and audio using deep learning, computer vision, and explainable forensic analysis.",
+      "language": "Software",
+      "html_url": "https://github.com/jeevan-charugundla/DeepProof-AI",
+      "stargazers_count": 0
     }
   ]
 }
